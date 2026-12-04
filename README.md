@@ -400,11 +400,6 @@ Edit `scheduler.py` to change the schedule:
 - [ ] **Incremental Loading**: Delta/incremental data loading strategies
 - [ ] **Data Lineage Tracking**: Track data transformations and dependencies
 
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ---
 
 **Note**: This project is for educational and portfolio purposes. Always respect API terms of service and rate limits when working with financial data APIs.
