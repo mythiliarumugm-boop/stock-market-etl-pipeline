@@ -399,11 +399,7 @@ Edit `scheduler.py` to change the schedule:
 - [ ] **Multi-Source Integration**: Additional data sources (Yahoo Finance, IEX Cloud)
 - [ ] **Incremental Loading**: Delta/incremental data loading strategies
 - [ ] **Data Lineage Tracking**: Track data transformations and dependencies
-## 👤 Author
 
-**Narahari Bheemaganapalli**
-- GitHub: [@Narahari2364](https://github.com/Narahari2364)
-- Email: [naraharibn2364@gmail.com](mailto:naraharibn2364@gmail.com)
 
 ## 📝 License
 
