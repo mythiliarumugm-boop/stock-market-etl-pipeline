@@ -1,8 +1,6 @@
 # 📈 Stock Market ETL Pipeline
 
-> Based on [Narahari2364/stock-market-etl-pipeline](https://github.com/Narahari2364/stock-market-etl-pipeline).
 
-![Tests](https://github.com/Narahari2364/stock-market-etl-pipeline/workflows/Tests/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.9+-blue.svg)
 ![Coverage](https://img.shields.io/badge/coverage-62%25-yellow.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
